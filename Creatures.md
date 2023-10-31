@@ -1,0 +1,14 @@
+# Creatures
+
+Throughout the game, you will encounter a wide range of wacky and ridiculous Creatures. Each Creature will have different statistics: imagination and health. The further you get through the map, not only will the number of Creatures increase, but the difficulty of enemies will rise. Each encounter tile stores data of specific types of Creature - enabling the game to scale the difficulty to whichever tile you chose to go through. Anytime you begin a battle, the code randomly assorts a group of creatures; meaning no encounter tile is the same. 
+
+## Easy Level Creatures:
+
+### Goldfish
+![da fish ](https://github.com/Slightly-More-Epic-Games/Toy-Game/assets/148089807/a69e25b4-0dde-43f0-b2d3-eba7f78d585f)
+
+Items:
+* Sword - Deals 2 damage to the target, - 1 Imagination
+* Umbrella - Deals 3 damage to the target, - 3 Imagination, - 1 Health, Grants the user Immunity from 
+  the next attack dealt to them
+* Apple - Heals the user + 1 Health every turn until hit by an attack

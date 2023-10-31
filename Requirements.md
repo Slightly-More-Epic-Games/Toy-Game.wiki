@@ -8,11 +8,20 @@
   "imagination") variable which should store an integer
 * The Player's health and imagination must be mutable by Creature 
   attacks
-*
-*
+* The Player must be able to add items through a 'shop' feature and through Creature drops.
+* 
 
 # Creature Class
 
 * Creatures should store item data
-* Creatures should 
+* Creatures should drop relevant items for the Player to store upon defeat
+* 
+*
+*
+*
+*
+*
+*
+*
+*
 *

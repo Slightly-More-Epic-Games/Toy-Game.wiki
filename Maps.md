@@ -1,8 +1,10 @@
 # Maps
 
-Within our game, we have multiple maps that make the game feel more immersive and interesting. Like the majority of assets that make up the game, many of these maps have been personally designed by our team. To fit with the concept of our game, we wanted the maps to visualise a childlike environment. 
+Within our game, we have multiple backgrounds that make the game feel more immersive and interesting. Like the majority of assets that make up the game, many of these maps have been personally designed by our team. To fit with the concept of our game, we wanted the maps to visualise a childlike environment. 
 
-Conceptually, the player character is using their imagination to engage in battles with inanimate objects found scattered all over their room/home. The game is set on the floor of the Players' bedroom where they fights these goofy creatures. The Player has shrunken down to the size of a __Lego™_ Brick_ - making their opponents feel more dangerous and threatening. 
+Conceptually, the player character is using their imagination to engage in battles with inanimate objects found scattered all over his room/home. The game is set on the floor of the Players' bedroom where they fights these goofy creatures. The Player has shrunken down to the size of a __Lego™_ Brick_ - making their opponents feel more dangerous and threatening. 
+
+Throughout the entire game, you will see a 'Pause' symbol in the top left corner of your screen. This is just so you can easily pause or quit your game at any point in your play-through. 
 
 ## Pathway Map
 
@@ -16,4 +18,14 @@ Once the game begins, the Player starts on the left hand side of a map. The map 
 * **Potion** - Toy-Box (Shop/Vendor) Encounter
 * **Flaming Battle-axe** - Boss Encounter
 
-The player is then presented with many choices. The Player has to decide which path they want to choose. Although the easiest option may be to go to all Easy tiles, the rewards you may find from harder encounters will be greater - it will be wise to be prepared before you reach the Boss battle.
+The player is then presented with many choices. The Player has to decide which path they want to choose. Although the easiest option may be to go to all Easy tiles, however, the rewards you find from harder encounters will be greater - it will be wise to be prepared before you reach the Boss battle. 
+
+## Encounter
+
+<img width="580" alt="Screenshot 2023-10-31 at 3 45 54 pm" src="https://github.com/Slightly-More-Epic-Games/Toy-Game/assets/148089807/93c8f722-3dc7-45ff-be5e-302199283854">
+
+You have entered a battle! Similar to many 8-Bit NES style RPGs, The Player character stands on opposing sides to the Creatures. This is to distinctly oppose who is friendly and who is foe. Above the Player and Creatures are Health bars. Keep an eye on your health as if it drops to 0, you will be defeated and prompted to start all over again! On the bottom of the screen, you will see the contents of the Player's bag. Whenever a new item is acquired, it will appear alongside the other items on the HUD. When hovering the mouse over the items, a description of the Item and its effects will pop up. Make sure you read the Items' descriptions careful as you wouldn't want to buff your opponents or harm yourself.
+
+To the left of the Inventory HUD, there will be a number. This number is your 'Imagination' stat. This is the game's equivalent to 'mana' or 'stamina'. To use Items, you will need to have sufficient Imagination value. For example, the basic 'Sword' attack costs 1 Imagination to deal 2 points of damage to the target. You must strategise how you use your Imagination: certain items synergise extremely well with others
+
+On the opposite side of the HUD, there is a button displaying "END". This is the button you will press to confirm that you have finished your turn. If you are out of Imagination, you should end your turn to begin the next turn of battle.

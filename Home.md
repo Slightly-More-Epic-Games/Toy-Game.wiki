@@ -1,4 +1,4 @@
-Welcome to the Wiki for our game: '_**The Legend of the Wyrm Destroyer**_'!
+Welcome to the Wiki for our game: '_**The Legend of the Wyrm Slayer**_'!
 
 
 As part of our First Year, Unit 1 Project, we were tasked to make a 2D game that fits an array of different requirements. Some include: 

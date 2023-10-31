@@ -2,7 +2,7 @@
 
 To make the game more interesting every time you play, the map is randomly generated: branching different paths and outcomes so that it is different every time. Like the majority of assets that make up the game, many of these maps have been personally designed by our team. To fit with the concept of our game, we wanted the maps to visualise a childlike environment. 
 
-Conceptually, the player character is using their imagination to engage in battles with inanimate objects found scattered all over his room/home. The game is set on the floor of the Players' bedroom where they fights these goofy creatures. The Player has shrunken down to the size of a __Lego™_ Brick_ - making their opponents feel more dangerous and threatening. 
+Conceptually, the player character is using their imagination to engage in battles with inanimate objects found scattered all over their room/home. The game is set on the floor of the Players' bedroom where they fights these goofy creatures. The Player has shrunken down to the size of a __Lego™_ Brick_ - making their opponents feel more dangerous and threatening. 
 
 Throughout the entire game, you will see a 'Pause' symbol in the top left corner of your screen. This is just so you can easily pause or quit your game at any point in your play-through. 
 

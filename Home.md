@@ -13,3 +13,5 @@ We hope you enjoy our game, we've put a lot of love into this little game :)
 
 ## Table of Contents:
 [Requirements](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Requirements)
+
+[Maps](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Maps)

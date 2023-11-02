@@ -1,6 +1,6 @@
 # Special Items
 
-## Teddy Bear
+## Teddy Bear ![teddy bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Misc/TeddyBear/Teddy%20Bear.png)
 
 Passive, item holder gains 4 imagination at the start of their turn
 
@@ -15,7 +15,7 @@ Entangled: when the creature takes damage they instead heal half the amount that
 Drops from:
 * ...
 
-## The Sour Wyrm's Acid
+## The Sour Wyrm's Acid ![the sour wyrm's acid](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Debuffs/Acid/acid.png)
 
 ...
 
@@ -92,7 +92,7 @@ Shielded: until the creatures next turn starts, all damage they take is halved (
 Drops from:
 * ...
 
-## Camera
+## Camera ![camera](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Debuffs/Camera/camera.png)
 
 Use once per turn for 5 imagination and 1 health, target gains "Blinded" status effect
 
@@ -101,7 +101,7 @@ Blinded: the creature skips their next turn
 Drops from:
 * ...
 
-## Glue
+## Glue ![glue](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Debuffs/Glue/glue.png)
 
 Use once per encounter for 2 imagination and 2 health, target gains "Glued" status effect
 
@@ -110,7 +110,7 @@ Glued: the creature takes and deals 50% damage (rounded up)
 Drops from:
 * ...
 
-## Marble
+## Marble ![marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Debuffs/Marble/Marble.png)
 
 Use once per encounter for 3 imagination, all creatures gain "Marbles!" status effect
 
@@ -119,7 +119,7 @@ Marbles!: cancel the creatures next attack, or end at the end of their turn
 Drops from:
 * ...
 
-## Boomerang
+## Boomerang ![boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Boomerang/boomerang.png)
 
 Use once per turn for 3 imagination, deals 1 damage to target, target gains "Boomerang Incoming" status effect
 
@@ -128,35 +128,35 @@ Boomerang Incoming: the creature takes 2 damage at the end of their next turn
 Drops from:
 * ...
 
-## Dice
+## Dice ![dice](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Dice/dice.png)
 
 Use once per turn for 1 imagination, all creatures individually either take 1 damage, or gain 1 health, with a 50% chance for each
 
 Drops from:
 * ...
 
-## Gyroscope
+## Gyroscope ![gyroscope](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Gyroscope/gyroscope.png)
 
 Use once per turn for 3 imagination, deal 1 damage to target, item user gains 1 health
 
 Drops from:
 * ...
 
-## Kite
+## Kite ![kite](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Kite/kite.png)
 
 Use once per turn for 4 imagination, deal 1 damage to target, item user gains 4 imagination
 
 Drops from:
 * ...
 
-## Unbranded Brick
+## Unbranded Brick ![unbranded brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/LegoBrick/lego.png)
 
 Use once per encounter for 3 imagination and 3 health, deals 6 damage to the last creature to attack target
 
 Drops from:
 * ...
 
-## Pencil
+## Pencil ![pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Pencil/pencil.png)
 
 Use once per turn for 3 imagination, deals 2 damage to target, 10% chance for target to gain "Poisoned!" status effect
 
@@ -165,7 +165,7 @@ Poisoned!: the creature loses 1 health every time their turn starts
 Drops from:
 * ...
 
-## Sugar
+## Sugar ![sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Sugar/sugar.png)
 
 Use once per encounter for 5 imagination and 2 health, target heals 5 health and gains "Sugar Crash" status effect
 
@@ -174,14 +174,14 @@ Sugar Crash: the creature loses 1 health every time their turn starts
 Drops from:
 * ...
 
-## Sword
+## Sword ![sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Sword/sword.png)
 
 Use once per turn for 1 imagination, deals 2 damage to target
 
 Drops from:
 * ...
 
-## Umbrella
+## Umbrella ![umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Weapons/Umbrella/umbrella.png)
 
 Use once per turn for 4 imagination and 1 health, deals 3 damage to target, item user gains "Blocking" status effect
 

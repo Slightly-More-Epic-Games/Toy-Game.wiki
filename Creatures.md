@@ -11,8 +11,8 @@ Health: 25
 Imagination: 10
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword-)
 
 # Enemies
 
@@ -24,14 +24,14 @@ Health: 5
 Imagination: 5
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
-* [Umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella)
-* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword-)
+* [Umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella-)
+* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
 
 Drops:
-* [](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella)
-* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple)
+* [](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella-)
+* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
 
 ###  Sock Puppet - Easy, Medium
 ![Sock Puppet Sprite](https://github.com/Slightly-More-Epic-Games/Toy-Game/assets/148089807/4dc3d8ea-e90d-4fc9-8e60-78e025a5c14a)
@@ -41,16 +41,16 @@ Health: 7
 Imagination: 5
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
-* [Kite](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#kite)
-* [Camera](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#camera)
-* [Movie](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#movie)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword-)
+* [Kite](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#kite-)
+* [Camera](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#camera-)
+* [Movie](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#movie-)
 
 Drops:
-* [Kite](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#kite)
-* [Camera](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#camera)
-* [Movie](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#movie)
+* [Kite](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#kite-)
+* [Camera](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#camera-)
+* [Movie](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#movie-)
 
 ### Hot Chocolate - Easy, Medium, Hard
 
@@ -59,17 +59,17 @@ Health: 8
 Imagination: 8
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
-* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple)
-* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield)
-* [Maracas](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#maracas)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword-)
+* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
+* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
+* [Maracas](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#maracas-)
 
 Drops:
-* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
-* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple)
-* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield)
-* [Maracas](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#maracas)
+* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword-)
+* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
+* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
+* [Maracas](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#maracas-)
 
 ### UFO - Easy, Medium, Hard
 
@@ -78,17 +78,17 @@ Health: 10
 Imagination: 8
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang)
-* [Umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella)
-* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield)
-* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang-)
+* [Umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella-)
+* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
+* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror-)
 
 Drops:
-* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang)
-* [Umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella)
-* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield)
-* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror)
+* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang-)
+* [Umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella-)
+* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
+* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror-)
 
 ### Rubber Duck - Medium, Hard
 
@@ -97,15 +97,15 @@ Health: 10
 Imagination: 5
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror)
-* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil)
-* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror-)
+* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
+* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble-)
 
 Drops:
-* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror)
-* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil)
-* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble)
+* [Hand Mirror](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#hand-mirror-)
+* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
+* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble-)
 
 ### Fidget Spinner - Medium, Hard
 
@@ -114,17 +114,17 @@ Health: 12
 Imagination: 5
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield)
-* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate)
-* [Gyroscope](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#gyroscope)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
+* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
+* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Gyroscope](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#gyroscope-)
 
 Drops:
-* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield)
-* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate)
-* [Gyroscope](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#gyroscope)
+* [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
+* [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
+* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Gyroscope](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#gyroscope-)
 
 ### Toxic Waste - Medium, Hard
 
@@ -133,17 +133,17 @@ Health: 12
 Imagination: 12
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil)
-* [Glue](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#glue)
-* [Highlighter](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#highlighter)
-* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
+* [Glue](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#glue-)
+* [Highlighter](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#highlighter-)
+* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar-)
 
 Drops:
-* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil)
-* [Glue](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#glue)
-* [Highlighter](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#highlighter)
-* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar)
+* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
+* [Glue](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#glue-)
+* [Highlighter](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#highlighter-)
+* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar-)
 
 ### Gumball - Medium, Hard
 
@@ -152,17 +152,17 @@ Health: 13
 Imagination: 8
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang)
-* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble)
-* [Cake](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#cake)
-* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang-)
+* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble-)
+* [Cake](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#cake-)
+* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar-)
 
 Drops:
-* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang)
-* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble)
-* [Cake](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#cake)
-* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar)
+* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang-)
+* [Marble](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#marble-)
+* [Cake](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#cake-)
+* [Sugar](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sugar-)
 
 
 ### Cube - Medium, Hard
@@ -172,17 +172,17 @@ Health: 15
 Imagination: 12
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-* [Dice](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#dice)
-* [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate)
-* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
+* [Dice](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#dice-)
+* [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick-)
+* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
 
 Drops:
-* [Dice](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#dice)
-* [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate)
-* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil)
+* [Dice](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#dice-)
+* [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick-)
+* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
 
 # Bosses
 
@@ -193,13 +193,13 @@ Health: 20
 Imagination: 25
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear) x2
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear) x-2
 * The Sour Wyrm's Acid
-* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil)
-* [Highlighter](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#highlighter)
+* [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
+* [Highlighter](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#highlighter-)
 
 Drops:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
 * The Sour Wyrm's Acid
 
 2 Minions, +2 every boss kill:
@@ -216,13 +216,13 @@ Health: 32
 Imagination: 25
 
 Items:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear) x2
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear) x-2
 * Blessing of the Entangled
-* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang)
-* [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick) x2
+* [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang-)
+* [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick) x-2
 
 Drops:
-* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
 * Blessing of the Entangled
 
 3 Minions, +2 every boss kill:

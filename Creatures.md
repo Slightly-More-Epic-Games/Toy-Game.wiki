@@ -222,11 +222,11 @@ Drops:
 * [The Sour Wyrm's Acid](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items/_edit#the-sour-wyrms-acid-)
 
 2 Minions, +2 every boss kill:
-* Fish
-* Hot Chocholate
-* Toxic Waste
-* UFO
-* Rubber Duck
+* [Goldfish](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#goldfish)
+* [Hot Chocolate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#hot-chocolate)
+* [UFO](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#ufo)
+* [Rubber Duck](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#rubber-duck)
+* [Toxic Waste](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#toxic-waste)
 
 ## Stringed Wyrm, The Entangled
 
@@ -245,8 +245,8 @@ Drops:
 * [Blessing of the Entangled](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items/_edit#blessing-of-the-entangled-)
 
 3 Minions, +2 every boss kill:
-* Fish
-* Cube
-* Gumball
-* Sock Puppet
-* Fidget Spinner
+* [Goldfish](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#goldfish)
+* [Sock Puppet](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#sock-puppet)
+* [Fidget Spinner](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#fidget-spinner)
+* [Gumball](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#gumball)
+* [Cube](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#cube)

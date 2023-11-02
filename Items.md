@@ -10,7 +10,9 @@ Drops from:
 
 ## The Sour Wyrm's Acid ![the sour wyrm's acid](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Debuffs/Acid/acid.png)
 
-Use once per encounter for ???
+Use once per encounter for 7 imagination and 2 health, target gains "Corrosion" status effect
+
+Corrosion: when the creature gets attacked, they take an extra 1 damage - this is a separate bit of damage so items like the shield will half it and the original damage separately
 
 Drops from:
 * [Sour Gummy Wyrm, The Corroded](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#sour-gummy-wyrm-the-corroded)

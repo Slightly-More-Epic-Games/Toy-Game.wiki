@@ -2,7 +2,7 @@
 
 ## Teddy Bear
 
-...
+Passive, item holder gains 4 imagination at the start of their turn
 
 Drops from:
 * ...
@@ -23,7 +23,6 @@ Drops from:
 * ...
 
 # Regular Items
-these items are all available in the shop
 
 ## Apple ![apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Buffs/Apple/apple.png)
 
@@ -94,73 +93,99 @@ Drops from:
 * ...
 
 ## Camera
-...
+
+Use once per turn for 5 imagination and 1 health, target gains "Blinded" status effect
+
+Blinded: the creature skips their next turn
 
 Drops from:
 * ...
 
 ## Glue
-...
+
+Use once per encounter for 2 imagination and 2 health, target gains "Glued" status effect
+
+Glued: the creature takes and deals 50% damage (rounded up)
 
 Drops from:
 * ...
 
 ## Marble
-...
+
+Use once per encounter for 3 imagination, all creatures gain "Marbles!" status effect
+
+Marbles!: cancel the creatures next attack, or end at the end of their turn
 
 Drops from:
 * ...
 
 ## Boomerang
-...
+
+Use once per turn for 3 imagination, deals 1 damage to target, target gains "Boomerang Incoming" status effect
+
+Boomerang Incoming: the creature takes 2 damage at the end of their next turn
 
 Drops from:
 * ...
 
 ## Dice
-...
+
+Use once per turn for 1 imagination, all creatures individually either take 1 damage, or gain 1 health, with a 50% chance for each
 
 Drops from:
 * ...
 
 ## Gyroscope
-...
+
+Use once per turn for 3 imagination, deal 1 damage to target, item user gains 1 health
 
 Drops from:
 * ...
 
 ## Kite
-...
+
+Use once per turn for 4 imagination, deal 1 damage to target, item user gains 4 imagination
 
 Drops from:
 * ...
 
-## LegoBrick
-...
+## Unbranded Brick
+
+Use once per encounter for 3 imagination and 3 health, deals 6 damage to the last creature to attack target
 
 Drops from:
 * ...
 
 ## Pencil
-...
+
+Use once per turn for 3 imagination, deals 2 damage to target, 10% chance for target to gain "Poisoned!" status effect
+
+Poisoned!: the creature loses 1 health every time their turn starts
 
 Drops from:
 * ...
 
 ## Sugar
-...
+
+Use once per encounter for 5 imagination and 2 health, target heals 5 health and gains "Sugar Crash" status effect
+
+Sugar Crash: the creature loses 1 health every time their turn starts
 
 Drops from:
 * ...
 
 ## Sword
-...
+
+Use once per turn for 1 imagination, deals 2 damage to target
 
 Drops from:
 * ...
 
 ## Umbrella
-...
+
+Use once per turn for 4 imagination and 1 health, deals 3 damage to target, item user gains "Blocking" status effect
+
+Blocking: the creature ignores the next attack
 
 Drops from:
 * ...

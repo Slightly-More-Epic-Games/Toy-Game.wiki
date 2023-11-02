@@ -129,13 +129,13 @@ Items:
 * [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
 * [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
 * [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Paper Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#paper-plate-)
 * [Gyroscope](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#gyroscope-)
 
 Drops:
 * [Shield](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#shield-)
 * [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Paper Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#paper-plate-)
 * [Gyroscope](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#gyroscope-)
 
 ### Toxic Waste
@@ -194,13 +194,13 @@ Items:
 * [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
 * [Dice](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#dice-)
 * [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick-)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Paper Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#paper-plate-)
 * [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
 
 Drops:
 * [Dice](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#dice-)
 * [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick-)
-* [Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#plate-)
+* [Paper Plate](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#paper-plate-)
 * [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
 
 # Bosses

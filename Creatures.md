@@ -213,13 +213,13 @@ Imagination: 25
 
 Items:
 * [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear) x2
-* The Sour Wyrm's Acid
+* [The Sour Wyrm's Acid](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items/_edit#the-sour-wyrms-acid-)
 * [Pencil](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#pencil-)
 * [Highlighter](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#highlighter-)
 
 Drops:
 * [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
-* The Sour Wyrm's Acid
+* [The Sour Wyrm's Acid](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items/_edit#the-sour-wyrms-acid-)
 
 2 Minions, +2 every boss kill:
 * Fish
@@ -236,13 +236,13 @@ Imagination: 25
 
 Items:
 * [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear) x2
-* Blessing of the Entangled
+* [Blessing of the Entangled](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items/_edit#blessing-of-the-entangled-)
 * [Boomerang](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#boomerang-)
 * [Unbranded Brick](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#unbranded-brick) x2
 
 Drops:
 * [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear-)
-* Blessing of the Entangled
+* [Blessing of the Entangled](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items/_edit#blessing-of-the-entangled-)
 
 3 Minions, +2 every boss kill:
 * Fish

@@ -182,7 +182,7 @@ Drops:
 
 # Bosses
 
-## gummy
+## Sour Gummy Wyrm, The Corroded
 
 Health: 20
 
@@ -190,13 +190,13 @@ Imagination: 25
 
 Items:
 * Teddy Bear x2
-* Acid
+* The Sour Wyrm's Acid
 * Pencil
 * Highlighter
 
 Drops:
 * Teddy Bear
-* Acid
+* The Sour Wyrm's Acid
 
 2 Minions, +2 every boss kill:
 * Fish
@@ -205,7 +205,7 @@ Drops:
 * UFO
 * Rubber Duck
 
-## string
+## Stringed Wyrm, The Entangled
 
 Health: 32
 
@@ -213,13 +213,13 @@ Imagination: 25
 
 Items:
 * Teddy Bear x2
-* String
+* Blessing of the Entangled
 * Boomerang
 * Unbranded Brick x2
 
 Drops:
 * Teddy Bear
-* String
+* Blessing of the Entangled
 
 3 Minions, +2 every boss kill:
 * Fish

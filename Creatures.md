@@ -30,10 +30,10 @@ Items:
 * [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
 
 Drops:
-* [](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella-)
+* [Umbrella](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#umbrella-)
 * [Apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#apple-)
 
-###  Sock Puppet - Easy, Medium
+### Sock Puppet - Easy, Medium
 ![Sock Puppet Sprite](https://github.com/Slightly-More-Epic-Games/Toy-Game/assets/148089807/4dc3d8ea-e90d-4fc9-8e60-78e025a5c14a)
 
 Health: 7

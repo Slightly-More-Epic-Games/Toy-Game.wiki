@@ -1,3 +1,5 @@
+# Teddy Bear
+
 # Apple ![apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Buffs/Apple/apple.png)
 
 Use once per turn for 1 imagination, Target gains "Appled" status effect
@@ -47,15 +49,13 @@ Use once per turn for 2 imagination and 1 health, target gains "Shielded" status
 
 Shielded: until the creatures next turn starts, all damage they take is halved (rounding up)
 
+# The Sour Wyrm's Acid
+
 # Camera
 
 # Glue
 
 # Marble
-
-# Teddy Bear
-
-# The Sour Wyrm's Acid
 
 # Boomerang
 

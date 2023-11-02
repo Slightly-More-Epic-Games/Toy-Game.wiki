@@ -6,7 +6,7 @@ Passive, item holder gains 4 imagination at the start of their turn
 
 Drops from:
 * [Sour Gummy Wyrm, The Corroded](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#sour-gummy-wyrm-the-corroded)
-* [...](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#stringed-wyrm-the-entangled)
+* [Stringed Wyrm, The Entangled](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Creatures#stringed-wyrm-the-entangled)
 
 ## The Sour Wyrm's Acid ![the sour wyrm's acid](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Debuffs/Acid/acid.png)
 

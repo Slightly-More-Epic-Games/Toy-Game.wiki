@@ -12,6 +12,8 @@ Items:
 * [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
 * [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
 
+# Enemies
+
 ### Goldfish - Easy, Medium
 ![da fish ](https://github.com/Slightly-More-Epic-Games/Toy-Game/assets/148089807/a69e25b4-0dde-43f0-b2d3-eba7f78d585f)
 

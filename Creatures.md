@@ -5,6 +5,7 @@ Throughout the game, you will encounter a wide range of wacky and ridiculous Cre
 ### Player
 
 Health: 25
+
 Imagination: 10
 
 Items:
@@ -15,6 +16,7 @@ Items:
 ![da fish ](https://github.com/Slightly-More-Epic-Games/Toy-Game/assets/148089807/a69e25b4-0dde-43f0-b2d3-eba7f78d585f)
 
 Health: 5
+
 Imagination: 5
 
 Items:
@@ -31,6 +33,7 @@ Drops:
 ![Sock Puppet Sprite](https://github.com/Slightly-More-Epic-Games/Toy-Game/assets/148089807/4dc3d8ea-e90d-4fc9-8e60-78e025a5c14a)
 
 Health: 7
+
 Imagination: 5
 
 Items:
@@ -48,6 +51,7 @@ Drops:
 ### Hot Chocolate - Easy, Medium, Hard
 
 Health: 8
+
 Imagination: 8
 
 Items:
@@ -66,6 +70,7 @@ Drops:
 ### UFO - Easy, Medium, Hard
 
 Health: 10
+
 Imagination: 8
 
 Items:
@@ -84,6 +89,7 @@ Drops:
 ### Rubber Duck - Medium, Hard
 
 Health: 10
+
 Imagination: 5
 
 Items:
@@ -100,6 +106,7 @@ Drops:
 ### Fidget Spinner - Medium, Hard
 
 Health: 12
+
 Imagination: 5
 
 Items:
@@ -118,6 +125,7 @@ Drops:
 ### Toxic Waste - Medium, Hard
 
 Health: 12
+
 Imagination: 12
 
 Items:
@@ -136,6 +144,7 @@ Drops:
 ### Gumball - Medium, Hard
 
 Health: 13
+
 Imagination: 8
 
 Items:
@@ -155,6 +164,7 @@ Drops:
 ### Cube - Medium, Hard
 
 Health: 15
+
 Imagination: 12
 
 Items:
@@ -175,6 +185,7 @@ Drops:
 ## gummy
 
 Health: 20
+
 Imagination: 25
 
 Items:
@@ -197,6 +208,7 @@ Drops:
 ## string
 
 Health: 32
+
 Imagination: 25
 
 Items:

@@ -23,6 +23,7 @@ Drops from:
 * ...
 
 # Regular Items
+these items are all available in the shop
 
 ## Apple ![apple](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Buffs/Apple/apple.png)
 

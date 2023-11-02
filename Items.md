@@ -46,3 +46,31 @@ Ready to Eat: when the creature dies, all creatures gain 2 health, this includes
 Use once per turn for 2 imagination and 1 health, target gains "Shielded" status effect
 
 Shielded: until the creatures next turn starts, all damage they take is halved (rounding up)
+
+# Camera
+
+# Glue
+
+# Marble
+
+# TeddyBear
+
+# The Sour Wyrm's Acid
+
+# Boomerang
+
+# Dice
+
+# Gyroscope
+
+# Kite
+
+# LegoBrick
+
+# Pencil
+
+# Sugar
+
+# Sword
+
+# Umbrella

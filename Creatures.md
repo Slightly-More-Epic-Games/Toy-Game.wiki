@@ -5,8 +5,8 @@ Throughout the game, you will encounter a wide range of wacky and ridiculous Cre
 ## Player
 
 Items:
-[Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
-[Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
+* [Teddy Bear](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#teddy-bear)
+* [Sword](https://github.com/Slightly-More-Epic-Games/Toy-Game/wiki/Items#sword)
 
 ## Easy Level Creatures:
 

@@ -2,6 +2,8 @@
 
 Throughout the game, you will encounter a wide range of wacky and ridiculous Creatures. Each Creature will have different statistics: imagination and health. The further you get through the map, not only will the number of Creatures increase, but the difficulty of enemies will rise. Each encounter tile stores data of specific types of Creature - enabling the game to scale the difficulty to whichever tile you chose to go through. Anytime you begin a battle, the code randomly assorts a group of creatures; meaning no encounter tile is the same. 
 
+# Player Character
+
 ### Player
 
 Health: 25

@@ -25,7 +25,7 @@ Use once per turn for 3 imagination, target gains "Highlighted" status effect
 
 Highlighted: next time the creature deals damage, all of its allies (including itself) gain 1 health
 
-# Maracas ![maracas](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Buffs/Maracas/maracas.pngg)
+# Maracas ![maracas](https://github.com/Slightly-More-Epic-Games/Toy-Game/blob/main/Toy%20Game/Assets/Items/Buffs/Maracas/maracas.png)
 
 Use once per turn for 4 imagination and 2 health, target gains "Maracas" status effect
 

@@ -53,7 +53,7 @@ Shielded: until the creatures next turn starts, all damage they take is halved (
 
 # Marble
 
-# TeddyBear
+# Teddy Bear
 
 # The Sour Wyrm's Acid
 
